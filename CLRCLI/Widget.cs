@@ -1,4 +1,5 @@
-﻿using CLRCLI.Widgets;
+﻿using System.Xml.Schema;
+using CLRCLI.Widgets;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -101,6 +102,16 @@ namespace CLRCLI
             {
                 if (value != _Text)
                 {
+                    if (value.Length < _Text.Length)
+                    {
+                        int difference = _Text.Length - value.Length;
+                        string whitespaces = "";
+                        for (int i = 0; i < difference; i++)
+                        {
+                            whitespaces += " ";
+                        }
+                        value += whitespaces;
+                    }
                     _Text = value;
                     if (TextChanged != null) { TextChanged(this, EventArgs.Empty); }
                     if (Parent != null) { Draw(); }
@@ -170,7 +181,7 @@ namespace CLRCLI
                      * Null check prevents drawing before fully instantiated (specifically when there's no parent).
                      * Works because everything (Except RootWindow) has a parent but only after it has been fully set up.
                      */
-                    if (Parent != null) { Draw(); } 
+                    if (Parent != null) { Draw(); }
                 }
             }
         }
