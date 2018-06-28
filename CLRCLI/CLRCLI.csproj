@@ -40,6 +40,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="ConsoleHelper.cs" />
+    <Compile Include="Utils\BufferLine.cs" />
+    <Compile Include="Utils\TextBuffer.cs" />
     <Compile Include="Widget.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Widgets\Button.cs" />
@@ -56,6 +58,7 @@
     <Compile Include="Widgets\Label.cs" />
     <Compile Include="RootWindow.cs" />
     <Compile Include="Widgets\Border.cs" />
+    <Compile Include="Widgets\MultiLineTextbox.cs" />
     <Compile Include="Widgets\SingleLineTextbox.cs" />
     <Compile Include="Widgets\SlideToggle.cs" />
     <Compile Include="Widgets\Spinner.cs" />
@@ -67,7 +70,8 @@
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
-    <PostBuildEvent></PostBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
   </PropertyGroup>
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
