@@ -17,7 +17,7 @@ widgets.
 
 Once the UI has been built (either in code, or by loading it from an XML
 source) - the Run() method of the RootWindow is used to begin taking user input
-and handling events. You will not be able to recieve any keyboard input via
+and handling events. You will not be able to receive any keyboard input via
 Console.ReadLine() or similar while it is active.
 
 RootWindow.Detach() is used to release control of the RootWindow so you can use
